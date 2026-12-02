@@ -1,0 +1,591 @@
+{
+ "asimetri_mobil": {
+  "pasangan": 105,
+  "asimetris": 104,
+  "selisih_rata_persen": 19.0717158209557,
+  "selisih_median_persen": 12.325686009896536,
+  "selisih_maks_persen": 125.39169360855509
+ },
+ "asimetri_jalan_kaki": {
+  "pasangan": 105,
+  "asimetris": 1,
+  "selisih_rata_persen": 0.00020975243968306405,
+  "selisih_median_persen": 0.0,
+  "selisih_maks_persen": 0.02202400616672173
+ },
+ "snap_m": {
+  "rata": 36.973333333333336,
+  "maks": 92.7,
+  "lokasi_maks": "Keraton Kasunanan Surakarta"
+ },
+ "contoh_pasangan": [
+  {
+   "dari": "Museum Batik Danar Hadi",
+   "ke": "Museum Radya Pustaka",
+   "mobil_m": 1304,
+   "jalan_kaki_m": 284,
+   "garis_lurus_m": 216
+  },
+  {
+   "dari": "Kampung Batik Kauman",
+   "ke": "Keraton Kasunanan Surakarta",
+   "mobil_m": 3271,
+   "jalan_kaki_m": 750,
+   "garis_lurus_m": 587
+  },
+  {
+   "dari": "Keraton Kasunanan Surakarta",
+   "ke": "Kampung Batik Kauman",
+   "mobil_m": 750,
+   "jalan_kaki_m": 750,
+   "garis_lurus_m": 587
+  }
+ ],
+ "rasio_jalan_garis_lurus": {
+  "mobil": 1.6611536322943572,
+  "jalan_kaki": 1.3564266004033867
+ },
+ "bobot": {
+  "mobil_jarak": {
+   "opt": 28268,
+   "rute": [
+    0,
+    9,
+    12,
+    6,
+    8,
+    13,
+    14,
+    2,
+    5,
+    1,
+    7,
+    4,
+    3,
+    10,
+    11,
+    0
+   ],
+   "nn": 33414,
+   "nn_gap": 18.204329984434697,
+   "ci": 29572,
+   "ci_gap": 4.61298995330409,
+   "nnls": 30569,
+   "nnls_gap": 8.139946228951464,
+   "cils": 29099,
+   "cils_gap": 2.9397198245365783
+  },
+  "mobil_waktu": {
+   "opt": 2570,
+   "rute": [
+    0,
+    14,
+    9,
+    12,
+    6,
+    8,
+    13,
+    2,
+    1,
+    5,
+    7,
+    4,
+    3,
+    10,
+    11,
+    0
+   ],
+   "nn": 3292,
+   "nn_gap": 28.09338521400778,
+   "ci": 2896,
+   "ci_gap": 12.684824902723735,
+   "nnls": 2636,
+   "nnls_gap": 2.568093385214008,
+   "cils": 2636,
+   "cils_gap": 2.568093385214008
+  },
+  "jalan_kaki_jarak": {
+   "opt": 24605,
+   "rute": [
+    0,
+    11,
+    10,
+    3,
+    4,
+    1,
+    5,
+    7,
+    2,
+    14,
+    13,
+    8,
+    6,
+    12,
+    9,
+    0
+   ],
+   "nn": 30223,
+   "nn_gap": 22.832757569599675,
+   "ci": 27917,
+   "ci_gap": 13.460678723836619,
+   "nnls": 24605,
+   "nnls_gap": 0.0,
+   "cils": 24605,
+   "cils_gap": 0.0
+  },
+  "silang": {
+   "durasi_rute_opt_jarak_s": 2658,
+   "durasi_rute_nn_jarak_s": 2940,
+   "jarak_rute_opt_waktu_m": 28614,
+   "kecepatan_rute_opt_kmj": 38.286230248307,
+   "kecepatan_rute_nn_kmj": 40.91510204081633,
+   "kecepatan_3ruas_akhir_nn_kmj": 50.86895200783545,
+   "rute_opt_jalan_kaki": [
+    0,
+    11,
+    10,
+    3,
+    4,
+    1,
+    5,
+    7,
+    2,
+    14,
+    13,
+    8,
+    6,
+    12,
+    9,
+    0
+   ],
+   "durasi_jalan_kaki_opt_menit": 325.48333333333335
+  }
+ },
+ "skenario": {
+  "A": {
+   "judul": "Sejarah dan budaya",
+   "objek": [
+    1,
+    2,
+    4,
+    8,
+    14
+   ],
+   "mobil": {
+    "opt": 11079,
+    "rute": [
+     0,
+     3,
+     1,
+     2,
+     4,
+     5,
+     0
+    ],
+    "nn": 12171,
+    "nn_gap": 9.856485242350393,
+    "ci": 11095,
+    "ci_gap": 0.14441736618828413,
+    "nnls": 11079,
+    "nnls_gap": 0.0,
+    "cils": 11095,
+    "cils_gap": 0.14441736618828413
+   },
+   "waktu": {
+    "opt": 1131,
+    "rute": [
+     0,
+     5,
+     4,
+     1,
+     3,
+     2,
+     0
+    ],
+    "nn": 1220,
+    "nn_gap": 7.869142351900972,
+    "ci": 1131,
+    "ci_gap": 0.0,
+    "nnls": 1131,
+    "nnls_gap": 0.0,
+    "cils": 1131,
+    "cils_gap": 0.0
+   },
+   "jalan_kaki": {
+    "opt": 8496,
+    "rute": [
+     0,
+     5,
+     4,
+     1,
+     3,
+     2,
+     0
+    ],
+    "nn": 9508,
+    "nn_gap": 11.911487758945386,
+    "ci": 8496,
+    "ci_gap": 0.0,
+    "nnls": 8496,
+    "nnls_gap": 0.0,
+    "cils": 8496,
+    "cils_gap": 0.0
+   },
+   "rute_mobil": [
+    0,
+    4,
+    1,
+    2,
+    8,
+    14,
+    0
+   ],
+   "rute_jalan_kaki": [
+    0,
+    14,
+    8,
+    1,
+    4,
+    2,
+    0
+   ],
+   "jalan_kaki_menit": 113.38333333333334
+  },
+  "B": {
+   "judul": "Batik dan belanja",
+   "objek": [
+    3,
+    5,
+    6,
+    7,
+    13
+   ],
+   "mobil": {
+    "opt": 13081,
+    "rute": [
+     0,
+     4,
+     1,
+     2,
+     3,
+     5,
+     0
+    ],
+    "nn": 13733,
+    "nn_gap": 4.984328415258772,
+    "ci": 13442,
+    "ci_gap": 2.7597278495527866,
+    "nnls": 13081,
+    "nnls_gap": 0.0,
+    "cils": 13081,
+    "cils_gap": 0.0
+   },
+   "waktu": {
+    "opt": 1143,
+    "rute": [
+     0,
+     4,
+     1,
+     2,
+     3,
+     5,
+     0
+    ],
+    "nn": 1196,
+    "nn_gap": 4.636920384951881,
+    "ci": 1186,
+    "ci_gap": 3.7620297462817147,
+    "nnls": 1143,
+    "nnls_gap": 0.0,
+    "cils": 1186,
+    "cils_gap": 3.7620297462817147
+   },
+   "jalan_kaki": {
+    "opt": 11937,
+    "rute": [
+     0,
+     5,
+     3,
+     2,
+     4,
+     1,
+     0
+    ],
+    "nn": 13698,
+    "nn_gap": 14.75245036441317,
+    "ci": 11950,
+    "ci_gap": 0.10890508502973946,
+    "nnls": 11950,
+    "nnls_gap": 0.10890508502973946,
+    "cils": 11950,
+    "cils_gap": 0.10890508502973946
+   },
+   "rute_mobil": [
+    0,
+    7,
+    3,
+    5,
+    6,
+    13,
+    0
+   ],
+   "rute_jalan_kaki": [
+    0,
+    13,
+    6,
+    5,
+    7,
+    3,
+    0
+   ],
+   "jalan_kaki_menit": 158.95
+  },
+  "C": {
+   "judul": "Rekreasi keluarga",
+   "objek": [
+    3,
+    9,
+    10,
+    11,
+    12
+   ],
+   "mobil": {
+    "opt": 19763,
+    "rute": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     2,
+     0
+    ],
+    "nn": 21805,
+    "nn_gap": 10.332439406972625,
+    "ci": 19763,
+    "ci_gap": 0.0,
+    "nnls": 19763,
+    "nnls_gap": 0.0,
+    "cils": 19763,
+    "cils_gap": 0.0
+   },
+   "waktu": {
+    "opt": 1517,
+    "rute": [
+     0,
+     1,
+     3,
+     4,
+     5,
+     2,
+     0
+    ],
+    "nn": 1705,
+    "nn_gap": 12.392880685563613,
+    "ci": 1517,
+    "ci_gap": 0.0,
+    "nnls": 1517,
+    "nnls_gap": 0.0,
+    "cils": 1517,
+    "cils_gap": 0.0
+   },
+   "jalan_kaki": {
+    "opt": 19093,
+    "rute": [
+     0,
+     5,
+     2,
+     4,
+     3,
+     1,
+     0
+    ],
+    "nn": 19899,
+    "nn_gap": 4.221442413449956,
+    "ci": 19093,
+    "ci_gap": 0.0,
+    "nnls": 19093,
+    "nnls_gap": 0.0,
+    "cils": 19093,
+    "cils_gap": 0.0
+   },
+   "rute_mobil": [
+    0,
+    3,
+    10,
+    11,
+    12,
+    9,
+    0
+   ],
+   "rute_jalan_kaki": [
+    0,
+    12,
+    9,
+    11,
+    10,
+    3,
+    0
+   ],
+   "jalan_kaki_menit": 252.16666666666666
+  }
+ },
+ "batas_bawah": {
+  "surakarta15": {
+   "opt": 28268,
+   "rcm": 25231,
+   "ap": 26884.0
+  },
+  "br17": {
+   "opt": 39,
+   "rcm": 0,
+   "ap": 0.0
+  },
+  "ftv33": {
+   "opt": 1286,
+   "rcm": 1099,
+   "ap": 1185.0
+  },
+  "ftv38": {
+   "opt": 1530,
+   "rcm": 1321,
+   "ap": 1438.0
+  },
+  "acak_14_18_rata_persen": {
+   "rcm": 73.44732946514094,
+   "ap": 76.9765460096999
+  }
+ },
+ "efek_batas_atas": [
+  {
+   "label": "surakarta15",
+   "ub_awal": 30569,
+   "tanpa": {
+    "status": "optimal",
+    "biaya": 28268,
+    "diekspansi": 863,
+    "dibangkitkan": 7383,
+    "maks_antrian": 6520,
+    "detik": 0.22149612500004423
+   },
+   "dengan": {
+    "status": "optimal",
+    "biaya": 28268,
+    "diekspansi": 863,
+    "dibangkitkan": 7383,
+    "maks_antrian": 3950,
+    "detik": 0.21814052400009132
+   }
+  },
+  {
+   "label": "br17",
+   "ub_awal": 39,
+   "tanpa": {
+    "status": "berhenti",
+    "biaya": Infinity,
+    "diekspansi": 16141,
+    "dibangkitkan": 166147,
+    "maks_antrian": 150006,
+    "detik": 9.452513022999938
+   },
+   "dengan": {
+    "status": "berhenti",
+    "biaya": 39,
+    "diekspansi": 24725,
+    "dibangkitkan": 248919,
+    "maks_antrian": 150002,
+    "detik": 11.464244188000066
+   }
+  },
+  {
+   "label": "acak16_1",
+   "ub_awal": 41879,
+   "tanpa": {
+    "status": "berhenti",
+    "biaya": Infinity,
+    "diekspansi": 19967,
+    "dibangkitkan": 169969,
+    "maks_antrian": 150002,
+    "detik": 8.853429821999953
+   },
+   "dengan": {
+    "status": "optimal",
+    "biaya": 41415,
+    "diekspansi": 72465,
+    "dibangkitkan": 566698,
+    "maks_antrian": 27540,
+    "detik": 15.146567527000002
+   }
+  },
+  {
+   "label": "acak16_7",
+   "ub_awal": 38684,
+   "tanpa": {
+    "status": "berhenti",
+    "biaya": Infinity,
+    "diekspansi": 20455,
+    "dibangkitkan": 170462,
+    "maks_antrian": 150007,
+    "detik": 9.511164667000003
+   },
+   "dengan": {
+    "status": "optimal",
+    "biaya": 38044,
+    "diekspansi": 52094,
+    "dibangkitkan": 406869,
+    "maks_antrian": 20952,
+    "detik": 10.093969369999968
+   }
+  },
+  {
+   "label": "acak16_10",
+   "ub_awal": 47382,
+   "tanpa": {
+    "status": "berhenti",
+    "biaya": Infinity,
+    "diekspansi": 20419,
+    "dibangkitkan": 170420,
+    "maks_antrian": 150001,
+    "detik": 8.917173515000059
+   },
+   "dengan": {
+    "status": "optimal",
+    "biaya": 45765,
+    "diekspansi": 54000,
+    "dibangkitkan": 419185,
+    "maks_antrian": 40564,
+    "detik": 11.368792826000004
+   }
+  }
+ ],
+ "brute_force": {
+  "per_rute_us": {
+   "11": 0.6500562169312168,
+   "12": 0.685269410373577
+  },
+  "est15_tanpa_faktor_jam": 16.594615613333332,
+  "est15_faktor_n_jam": 20.743269516666665,
+  "rasio_per_rute_11_12": 1.0541694587717265
+ },
+ "memori_pd_acak_mib": {
+  "10": 0.20014190673828125,
+  "12": 0.9372711181640625,
+  "14": 4.2494049072265625,
+  "16": 19.025367736816406,
+  "18": 84.171875
+ },
+ "memori_bnb_batas": {
+  "acak18_1": {
+   "status": "berhenti",
+   "mib": 686.5573387145996,
+   "detik_dengan_tracemalloc": 37.927393607,
+   "maks_antrian": 150006
+  },
+  "br17": {
+   "status": "berhenti",
+   "mib": 564.7454872131348,
+   "detik_dengan_tracemalloc": 32.530196718,
+   "maks_antrian": 150006
+  }
+ }
+}

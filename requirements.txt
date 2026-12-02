@@ -1,0 +1,6 @@
+# Algoritma (tsp_algoritma_v2.py) hanya memakai pustaka standar Python.
+# Pustaka berikut hanya untuk analisis tambahan dan pembuatan gambar.
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+Pillow>=10.0

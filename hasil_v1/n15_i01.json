@@ -1,0 +1,1 @@
+{"n": 15, "instans": 1, "simpul": "0 1 2 3 4 5 6 7 8 9 10 11 12 13 14", "optimal_m": 28268, "greedy_m": 33414, "gap_greedy_persen": 18.204, "waktu_greedy_ms": 0.02386849996582896, "waktu_bnb_ms": 288.85908199981714, "waktu_pd_ms": 202.95400400004837, "bnb_dibangkitkan": 7383, "bnb_diekspansi": 863, "pd_status": 114688, "waktu_bf_ms": "", "bf_rute": ""}
