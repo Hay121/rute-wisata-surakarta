@@ -1,6 +1,7 @@
 # Rute Wisata Kota Surakarta: Algoritma Eksak dan Heuristik untuk TSP Asimetris
 
-Repositori ini berisi kode program, data, hasil eksperimen, dan demo web untuk makalah:
+Repositori ini berisi seluruh berkas tugas proyek Desain dan Analisis Algoritma (Kelompok 12):
+makalah, slide presentasi, kode program, data, hasil eksperimen, dan demo web untuk makalah:
 
 > Ahmad Fahmi Haykal, Daffabian Farel Rizky Putra, Panji Afan Ridhani.
 > **Perbandingan Algoritma Eksak dan Heuristik untuk Rute Wisata Kota Surakarta.**
@@ -12,12 +13,25 @@ mengunjungi setiap objek wisata tepat satu kali, lalu kembali ke stasiun dengan 
 Data jaraknya adalah jarak jalan dari OpenStreetMap, sehingga jarak A → B bisa berbeda dengan B → A.
 Karena itu persoalannya dimodelkan sebagai *travelling salesperson problem* asimetris (ATSP).
 
-**Demo web:** https://Hay121.github.io/rute-wisata-surakarta/demo/ (atau buka `demo/index.html` lewat server lokal, lihat bagian Demo web).
+## Berkas tugas
+
+| Item | Lokasi | Keterangan |
+|---|---|---|
+| Makalah | [`makalah/Makalah_DAA_Kelompok12_RuteWisataSurakarta.pdf`](makalah/Makalah_DAA_Kelompok12_RuteWisataSurakarta.pdf) | Naskah lengkap 8 halaman, format template JIP |
+| Slide presentasi | [`slide/Slide_DAA_Kelompok12_RuteWisataSurakarta.pdf`](slide/Slide_DAA_Kelompok12_RuteWisataSurakarta.pdf) | 14 slide |
+| Kode program | [`tsp_algoritma_v2.py`](tsp_algoritma_v2.py) dan skrip lain di folder utama | Tujuh algoritma, validasi, dan eksperimen (lihat [Struktur repositori](#struktur-repositori)) |
+| Data dan hasil | `data_surakarta.json`, `tsplib/`, `hasil_v1/`, `hasil_v2/`, `ringkasan_*.csv` | Semua angka di makalah berasal dari berkas ini |
+| Demo web | [`demo/`](demo/) | Halaman interaktif untuk presentasi, bisa dibuka di https://Hay121.github.io/rute-wisata-surakarta/demo/ |
+| Jurnal tujuan | JIP (Jurnal Informatika Polinema), SINTA 4 | https://jurnal.polinema.ac.id/index.php/jip |
+
+Cara membaca yang disarankan: makalah dulu, lalu slide, lalu jalankan `python uji_validasi.py`
+untuk memastikan implementasi algoritma benar (lihat [Cara menjalankan](#cara-menjalankan)).
 
 ---
 
 ## Daftar isi
 
+0. [Berkas tugas](#berkas-tugas)
 1. [Algoritma yang dibandingkan](#algoritma-yang-dibandingkan)
 2. [Hasil utama](#hasil-utama)
 3. [Struktur repositori](#struktur-repositori)
@@ -37,7 +51,7 @@ Simpul 0 (stasiun) selalu menjadi titik awal sekaligus titik akhir.
 
 | Jenis | Algoritma | Fungsi | Kompleksitas waktu |
 |---|---|---|---|
-| Eksak | Brute force (*exhaustive search*) | `brute_force` | O(n · n!) |
+| Eksak | Brute force (*exhaustive search*) | `brute_force` | O(n!) |
 | Eksak | Branch and bound, *reduced cost matrix*, *least cost search* | `branch_and_bound` | eksponensial, bergantung pada batas bawah |
 | Eksak | Program dinamis Held-Karp (bitmask) | `program_dinamis` | O(n² · 2ⁿ), memori O(n · 2ⁿ) |
 | Heuristik | Nearest neighbor (NN, *greedy*) | `greedy_nearest_neighbor` | O(n²) |
@@ -47,7 +61,8 @@ Simpul 0 (stasiun) selalu menjadi titik awal sekaligus titik akhir.
 
 Catatan implementasi:
 
-- **Brute force** tidak membagi dua jumlah rute (n − 1)!/2, karena pada graf asimetris rute dan kebalikannya bisa berbeda panjang.
+- **Brute force** memeriksa (n − 1)! rute dan panjang tiap rute dihitung dalam O(n), sehingga waktunya O(n · (n − 1)!) = O(n!).
+  Jumlah rute tidak dibagi dua menjadi (n − 1)!/2, karena pada graf asimetris rute dan kebalikannya bisa berbeda panjang.
 - **Branch and bound** mengikuti skema Horowitz dkk. dengan fungsi pembatas dari Little dkk. (1963):
   ĉ(S) = ĉ(R) + A(i, j) + r. Simpul daun pertama yang diambil dari antrian prioritas adalah solusi optimal.
   Parameter opsional `batas_atas_awal` dan `rute_awal` dipakai untuk menguji efek batas atas dari heuristik.
@@ -93,26 +108,38 @@ Ringkasan lengkap ada di `ringkasan_v2.csv`, `ringkasan_tsplib.csv`, dan `analis
 
 ```
 rute-wisata-surakarta/
-├── tsp_algoritma_v2.py        # tujuh algoritma (dipakai di makalah)
+│
+├── makalah/                   # DOKUMEN TUGAS
+│   └── Makalah_DAA_Kelompok12_RuteWisataSurakarta.pdf
+├── slide/
+│   └── Slide_DAA_Kelompok12_RuteWisataSurakarta.pdf
+│
+├── tsp_algoritma_v2.py        # KODE PROGRAM: tujuh algoritma (dipakai di makalah)
 ├── uji_validasi.py            # validasi: contoh Horowitz dkk. dan br17 (TSPLIB)
 ├── eksperimen.py              # tahap 1: subset data Surakarta + waktu brute force (hasil_v1/)
 ├── eksperimen_v2.py           # tahap 2: semua algoritma, instans acak, TSPLIB, memori (hasil_v2/)
 ├── tambah_cils.py             # menambah hasil CI+LS, memori PD per n, memori B&B saat batas tercapai
 ├── analisis_v2.py             # bobot waktu dan jalan kaki, skenario wisata, batas bawah, efek batas atas
 ├── grafik_v2.py               # membuat gambar makalah di gambar/
+│                              # PENGAMBILAN DATA
 ├── fetch_matrix.py            # mengambil matriks jarak dan waktu mobil dari OSRM
 ├── fetch_jalan_kaki.py        # mengambil matriks jalan kaki dari routing.openstreetmap.de
 ├── ambil_geometri_rute.py     # geometri jalan rute optimal dan NN (untuk peta)
+│                              # VERSI AWAL (tahap 1)
 ├── tsp_algoritma.py           # versi awal algoritma (dipakai eksperimen.py)
 ├── uji_contoh_horowitz.py     # uji cepat versi awal dengan contoh Horowitz dkk.
+│                              # DATA
 ├── data_surakarta.json        # 15 lokasi + matriks jarak (m) dan waktu (detik) mobil
 ├── fossgis_foot_raw.json      # matriks jarak dan waktu jalan kaki
 ├── geometri_rute.json         # garis jalan rute optimal dan NN
 ├── tsplib/                    # 9 instans ATSP dari TSPLIB
+│                              # HASIL EKSPERIMEN
 ├── hasil_v1/, hasil_v2/       # hasil per instans (JSON)
 ├── ringkasan_*.csv            # ringkasan hasil per kelompok dan per n
 ├── analisis_v2.json           # hasil analisis tambahan
+├── lingkungan_uji.json        # spesifikasi perangkat dan versi Python saat pengujian
 ├── gambar/                    # gambar yang dipakai di makalah
+│                              # DEMO
 ├── demo/                      # demo web interaktif (HTML + JavaScript)
 ├── requirements.txt
 └── LICENSE
